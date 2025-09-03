@@ -1,0 +1,42 @@
+-------------------------------------------------------------------------------
+Test set: snakegame.SnakeGameTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.081 s <<< FAILURE! -- in snakegame.SnakeGameTest
+snakegame.SnakeGameTest.testNewBodyPartAdded -- Time elapsed: 0.066 s <<< ERROR!
+java.lang.IllegalAccessError: class javafx.embed.swing.JFXPanel (in unnamed module @0x45b4c3a9) cannot access class com.sun.javafx.logging.PlatformLogger (in module javafx.base) because module javafx.base does not export com.sun.javafx.logging to unnamed module @0x45b4c3a9
+	at javafx.embed.swing.JFXPanel.<clinit>(JFXPanel.java:148)
+	at TDT4100_project@0.0.1-SNAPSHOT/snakegame.SnakeGameTest.setUp(SnakeGameTest.java:21)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
+snakegame.SnakeGameTest.testSnakeDoesNotReverseIntoItself -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class javafx.embed.swing.JFXPanel
+	at TDT4100_project@0.0.1-SNAPSHOT/snakegame.SnakeGameTest.setUp(SnakeGameTest.java:21)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalAccessError: class javafx.embed.swing.JFXPanel (in unnamed module @0x45b4c3a9) cannot access class com.sun.javafx.logging.PlatformLogger (in module javafx.base) because module javafx.base does not export com.sun.javafx.logging to unnamed module @0x45b4c3a9 [in thread "main"]
+	at javafx.embed.swing.JFXPanel.<clinit>(JFXPanel.java:148)
+	... 4 more
+
+snakegame.SnakeGameTest.testFoodCollisionLogic -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class javafx.embed.swing.JFXPanel
+	at TDT4100_project@0.0.1-SNAPSHOT/snakegame.SnakeGameTest.setUp(SnakeGameTest.java:21)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalAccessError: class javafx.embed.swing.JFXPanel (in unnamed module @0x45b4c3a9) cannot access class com.sun.javafx.logging.PlatformLogger (in module javafx.base) because module javafx.base does not export com.sun.javafx.logging to unnamed module @0x45b4c3a9 [in thread "main"]
+	at javafx.embed.swing.JFXPanel.<clinit>(JFXPanel.java:148)
+	... 4 more
+
+snakegame.SnakeGameTest.testSnakeStartsEmptyThenAddsHead -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NoClassDefFoundError: Could not initialize class javafx.embed.swing.JFXPanel
+	at TDT4100_project@0.0.1-SNAPSHOT/snakegame.SnakeGameTest.setUp(SnakeGameTest.java:21)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalAccessError: class javafx.embed.swing.JFXPanel (in unnamed module @0x45b4c3a9) cannot access class com.sun.javafx.logging.PlatformLogger (in module javafx.base) because module javafx.base does not export com.sun.javafx.logging to unnamed module @0x45b4c3a9 [in thread "main"]
+	at javafx.embed.swing.JFXPanel.<clinit>(JFXPanel.java:148)
+	... 4 more
+

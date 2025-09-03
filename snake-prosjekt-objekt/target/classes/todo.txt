@@ -1,0 +1,2 @@
+Fikse måte å lagre highscores i dokument
+Fikse start meny og restart knapp osv
